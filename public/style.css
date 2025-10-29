@@ -1,0 +1,179 @@
+/* Body */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: whitesmoke;
+}
+
+
+
+/*  Nav___Bar__Section */
+.nav_bar {
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: whitesmoke;
+    width: 100%;
+    background-color: rgb(43, 37, 37);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.logo {
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+
+.nav_links {
+    margin-top: 30px;
+    list-style: none;
+    float: right;
+}
+
+
+.nav_links li {
+    display: inline-block;
+    font-size: 20px;
+}
+
+.nav_links a {
+    margin-top: 40px;
+    padding: 10px;
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.nav_links a:hover {
+    color: rgb(192, 192, 255);
+}
+
+.logo {
+    padding-left: 10px;
+    margin: 0;
+}
+
+
+
+/* Hero_Section */
+.hero {
+    height: 100vh;
+    background: url('./images/hero_img.jpg') no-repeat center center/cover;
+    position: relative;
+    padding-top: 30%;
+}
+
+
+
+/* Card__Secction */
+
+.card_img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.card_container {
+    text-align: center;
+    background-color: rgb(43, 37, 37);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    color: whitesmoke;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.img_btn {
+    cursor: pointer;
+    border: none;
+    background-color: black;
+    color: whitesmoke;
+    font-weight: bolder;
+    border-radius: 20px;
+    font-style: italic;
+    padding: 10px;
+    width: 130px;
+    margin-top: 20px;
+}
+
+.img_btn:hover {
+    box-shadow: 0px 0px 20px 2px black;
+}
+
+.pricing:hover {
+    box-shadow: 0px 0px 30px 2px black;
+
+}
+
+.img_card:hover {
+    box-shadow: 0px 0px 30px 2px rgb(43, 37, 37);
+}
+
+
+/* Footer__Section */
+.footer {
+    text-align: center;
+    background-color: rgb(43, 37, 37);
+    color: white;
+    margin: 50px 0px 0px 0px;
+    padding: 80px 20px 20px 0px;
+    height: 250px;
+}
+
+.footer a {
+    margin: 20px;
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.email_inp {
+    font-size: 15px;
+    padding: 15px 0px 15px 50px;
+    width: 50%;
+    border-radius: 20px;
+    border: none;
+}
+
+.icon {
+    color: black;
+    position: absolute;
+    font-size: 20px;
+    padding: 15px;
+    text-align: right;
+}
+
+.submit_btn {
+    font-weight: bolder;
+    border: none;
+    font-size: 15px;
+    width: 150px;
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+    background-color: #17665f;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.footer_links {
+    border-radius: 100%;
+    width: 200px;
+    font-size: 30px;
+    background-color: #17665f;
+    padding: 10px 7px 10px 7px;
+    color: whitesmoke;
+}
+
+.footer_links:hover {
+    background-color: rgb(206, 168, 242);
+    box-shadow: 0 2px 20px 10px black;
+    color: black;
+}
+
+.submit_btn:hover {
+    box-shadow: 0 2px 20px 10px black;
+    background-color: rgb(206, 168, 242);
+    color: black;
+}
